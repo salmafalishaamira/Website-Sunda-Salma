@@ -1,0 +1,665 @@
+
+<!DOCTYPE html>
+<html lang="su">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Materi Wayang | Seratan Salma</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600&family=Playfair+Display:ital,wght@0,400;1,700&family=Quicksand:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --soft-pink: #fff0f3;
+            --ribbon-pink: #ffb7c5;
+            --dark-pink: #d88193;
+            --text-brown: #6d4c41;
+            --white: #ffffff;
+            --cream-puff: #fff8f9;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            margin: 0;
+            background-color: var(--soft-pink);
+            background-image: radial-gradient(#f8bbd0 0.5px, transparent 0.5px);
+            background-size: 20px 20px;
+            font-family: 'Quicksand', sans-serif;
+            color: var(--text-brown);
+            line-height: 1.8;
+        }
+
+        /* HEADER */
+        header {
+            background: var(--white);
+            padding: 18px 6%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 18px;
+            border-bottom: 2px solid var(--ribbon-pink);
+            position: sticky;
+            top: 0;
+            z-index: 10;
+        }
+
+        .logo {
+            font-family: 'Dancing Script', cursive;
+            font-size: 1.8rem;
+            color: var(--dark-pink);
+            white-space: nowrap;
+        }
+
+        nav {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 18px;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: var(--text-brown);
+            font-weight: 600;
+            transition: .2s;
+        }
+
+        nav a:hover {
+            color: var(--dark-pink);
+        }
+
+        /* MAIN CONTENT */
+        .container {
+            max-width: 950px;
+            margin: 38px auto;
+            padding: 0 20px;
+        }
+
+        .hero {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .bow {
+            color: var(--dark-pink);
+            font-size: 2.4rem;
+        }
+
+        h1 {
+            font-family: 'Dancing Script', cursive;
+            color: var(--dark-pink);
+            font-size: clamp(2.7rem, 7vw, 4rem);
+            line-height: 1.2;
+            margin: 5px 0 8px;
+        }
+
+        .subtitle {
+            font-family: 'Playfair Display', serif;
+            font-style: italic;
+            color: #a8767e;
+            margin: 0;
+        }
+
+        /* MATERI CARD */
+        .card {
+            background: var(--white);
+            border: 2px dashed var(--ribbon-pink);
+            border-radius: 25px;
+            padding: 28px 32px;
+            margin: 22px 0;
+            box-shadow: 8px 8px 0 var(--ribbon-pink);
+        }
+
+        h2 {
+            font-family: 'Dancing Script', cursive;
+            font-size: 2.15rem;
+            color: var(--dark-pink);
+            margin: 0 0 12px;
+            border-bottom: 1px dotted var(--ribbon-pink);
+            padding-bottom: 8px;
+        }
+
+        h3 {
+            color: var(--dark-pink);
+            margin-bottom: 5px;
+        }
+
+        p {
+            margin: 10px 0;
+        }
+
+        ul, ol {
+            padding-left: 24px;
+        }
+
+        li {
+            margin: 7px 0;
+        }
+
+        .highlight {
+            background: var(--cream-puff);
+            border-left: 5px solid var(--ribbon-pink);
+            border-radius: 12px;
+            padding: 14px 18px;
+            margin: 14px 0;
+        }
+
+        /* GRID */
+        .two-col {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 18px;
+        }
+
+        .mini-card {
+            background: var(--cream-puff);
+            border: 1px solid #ffe0e7;
+            border-radius: 16px;
+            padding: 17px;
+        }
+
+        /* YOUTUBE */
+        .video-box {
+            text-align: center;
+            background: var(--cream-puff);
+            border: 2px dashed var(--ribbon-pink);
+            border-radius: 18px;
+            padding: 25px 18px;
+        }
+
+        .video-link {
+            display: inline-block;
+            margin-top: 10px;
+            padding: 10px 20px;
+            background: var(--dark-pink);
+            color: white;
+            border-radius: 25px;
+            text-decoration: none;
+            font-weight: 700;
+        }
+
+        .video-link:hover {
+            background: #c66f83;
+        }
+
+        .back-link {
+            display: inline-block;
+            color: var(--dark-pink);
+            text-decoration: none;
+            font-weight: 700;
+            margin-top: 8px;
+        }
+
+        /* FOOTER */
+        footer {
+            text-align: center;
+            padding: 35px 15px;
+            font-family: 'Dancing Script', cursive;
+            font-size: 1.4rem;
+            color: var(--dark-pink);
+        }
+
+        /* RESPONSIVE */
+        @media (max-width: 700px) {
+            header {
+                flex-direction: column;
+            }
+
+            nav {
+                justify-content: center;
+                gap: 12px;
+            }
+
+            .two-col {
+                grid-template-columns: 1fr;
+            }
+
+            .card {
+                padding: 22px 20px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+    <div class="logo">Seratan Salma ୨୧</div>
+
+    <nav>
+        <a href="index.html">Beranda</a>
+        <a href="daftar isi.html">Daptar Eusi</a>
+        <a href="biodata.html">Biodata</a>
+        <a href="kontak.html">Kontak</a>
+    </nav>
+</header>
+
+
+<main class="container">
+
+    <!-- JUDUL -->
+    <section class="hero">
+        <div class="bow">୨୧</div>
+
+        <h1>Wayang</h1>
+
+        <p class="subtitle">
+            Matéri Pangajaran Basa Sunda
+        </p>
+    </section>
+
+
+    <!-- 1. WANGENAN -->
+    <section class="card">
+
+        <h2>1. Wangenan Wayang</h2>
+
+        <p>
+            Wayang nyaéta salah sahiji kasenian tradisional anu
+            dipintonkeun ku cara ngagerakkeun boneka atawa tokoh
+            anu dijieun tina kulit, kai, atawa bahan séjénna.
+
+            Dina pintonan wayang, dalang miboga pancén pikeun
+            ngagerakkeun tokoh, nyaritakeun lalakon,
+            sarta ngatur jalanna pagelaran.
+        </p>
+
+        <div class="highlight">
+            <b>Intina:</b>
+
+            Wayang lain saukur hiburan, tapi ogé mangrupa média
+            pikeun nepikeun piwuruk, ajén moral, jeung ajén budaya
+            ka masarakat.
+        </div>
+
+    </section>
+
+
+    <!-- 2. SAJARAH -->
+    <section class="card">
+
+        <h2>2. Sajarah Singget Wayang</h2>
+
+        <p>
+            Wayang geus lila dipikawanoh dina kahirupan masarakat
+            Nusantara. Dina kamekaranana, wayang meunang pangaruh
+            tina rupa-rupa budaya jeung kapercayaan anu aya
+            di masarakat.
+
+            Carita-caritana tuluy diadaptasi luyu jeung kaayaan
+            sarta kabudayaan di unggal wewengkon.
+        </p>
+
+        <p>
+            Di Tatar Sunda, salah sahiji kasenian wayang anu
+            kawentar nyaéta Wayang Golek.
+
+            Kasenian ieu mekar sarta jadi bagian tina identitas
+            budaya Sunda.
+
+            Pintonanana dipirig ku gamelan Sunda jeung kakawihan,
+            sarta dipingpin ku saurang dalang.
+        </p>
+
+    </section>
+
+
+    <!-- 3. JENIS WAYANG -->
+    <section class="card">
+
+        <h2>3. Rupa-rupa Wayang</h2>
+
+        <div class="two-col">
+
+            <div class="mini-card">
+
+                <h3>① Wayang Golek</h3>
+
+                <p>
+                    Wayang anu dijieun tina kai sarta wangunna
+                    siga boneka.
+
+                    Wayang golek kasohor di Jawa Barat,
+                    hususna dina kabudayaan Sunda.
+                </p>
+
+            </div>
+
+
+            <div class="mini-card">
+
+                <h3>② Wayang Kulit</h3>
+
+                <p>
+                    Wayang anu dijieun tina kulit sato
+                    anu geus diolah.
+
+                    Biasana dipintonkeun ku bayangan
+                    anu katingali dina layar.
+                </p>
+
+            </div>
+
+
+            <div class="mini-card">
+
+                <h3>③ Wayang Klitik</h3>
+
+                <p>
+                    Wayang anu dijieun tina kai ipis
+                    sarta miboga wangun anu datar.
+
+                    Ieu wayang dipintonkeun ku cara
+                    digerakkeun ku dalang.
+                </p>
+
+            </div>
+
+
+            <div class="mini-card">
+
+                <h3>④ Wayang Wong</h3>
+
+                <p>
+                    Pintonan wayang anu tokoh-tokohna
+                    dipaénkeun ku jalma anu maké kostum
+                    jeung tata rias husus.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- 4. WAYANG GOLEK -->
+    <section class="card">
+
+        <h2>4. Wayang Golek Sunda</h2>
+
+        <p>
+            Wayang Golek mangrupa salah sahiji kasenian
+            tradisional Sunda anu ngagunakeun boneka tina kai.
+
+            Tokoh-tokohna miboga rupa, pakéan, jeung watek
+            anu béda-béda.
+        </p>
+
+        <p>
+            Dina pintonan Wayang Golek, dalang nyaritakeun
+            hiji lalakon bari ngagerakkeun boneka wayang.
+
+            Pagelaran biasana dipirig ku gamelan Sunda,
+            juru kawih, jeung sora tokoh anu diucapkeun
+            ku dalang.
+        </p>
+
+        <div class="highlight">
+
+            Wayang Golek jadi salah sahiji warisan budaya Sunda
+            anu penting pikeun dipikawanoh, diajénan,
+            jeung dipiara ku generasi ngora.
+
+        </div>
+
+    </section>
+
+
+    <!-- 5. UNSUR WAYANG -->
+    <section class="card">
+
+        <h2>5. Unsur-unsur dina Pintonan Wayang</h2>
+
+        <ul>
+
+            <li>
+                <b>Dalang:</b>
+
+                Jalma anu mingpin pagelaran, ngagerakkeun wayang,
+                jeung nyaritakeun lalakon.
+            </li>
+
+            <li>
+                <b>Wayang:</b>
+
+                Boneka atawa tokoh anu dipaké dina pintonan.
+            </li>
+
+            <li>
+                <b>Lalakon:</b>
+
+                Carita anu jadi dasar dina pagelaran wayang.
+            </li>
+
+            <li>
+                <b>Gamelan:</b>
+
+                Alat musik tradisional anu dipaké pikeun
+                ngiringan pintonan.
+            </li>
+
+            <li>
+                <b>Juru kawih:</b>
+
+                Jalma anu ngahaleuangkeun lagu pikeun
+                ngalengkepan pagelaran.
+            </li>
+
+            <li>
+                <b>Panongton:</b>
+
+                Masarakat anu lalajo sarta ngararasakeun
+                pintonan wayang.
+            </li>
+
+        </ul>
+
+    </section>
+
+
+    <!-- 6. TOKOH WAYANG -->
+    <section class="card">
+
+        <h2>6. Tokoh-tokoh dina Wayang</h2>
+
+        <p>
+            Dina carita wayang, aya rupa-rupa tokoh anu
+            miboga watek jeung sipat séwang-séwangan.
+
+            Sababaraha tokoh anu kasohor nyaéta:
+        </p>
+
+        <div class="two-col">
+
+            <div class="mini-card">
+
+                <h3>Arjuna</h3>
+
+                <p>
+                    Salah sahiji Pandawa anu dipikawanoh
+                    miboga sipat wijaksana, taliti,
+                    jeung ahli dina kaparigelan perang.
+                </p>
+
+            </div>
+
+
+            <div class="mini-card">
+
+                <h3>Bima</h3>
+
+                <p>
+                    Tokoh Pandawa anu dipikawanoh kuat,
+                    tegas, jeung satia kana bebeneran.
+                </p>
+
+            </div>
+
+
+            <div class="mini-card">
+
+                <h3>Yudistira</h3>
+
+                <p>
+                    Tokoh Pandawa anu dipikawanoh jujur,
+                    sabar, jeung adil.
+                </p>
+
+            </div>
+
+
+            <div class="mini-card">
+
+                <h3>Semar</h3>
+
+                <p>
+                    Tokoh panakawan anu mindeng méré piwuruk,
+                    naséhat, jeung pangajaran kahirupan.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- 7. FUNGSI WAYANG -->
+    <section class="card">
+
+        <h2>7. Fungsi jeung Ajén-inajén Wayang</h2>
+
+        <p>
+            Wayang miboga sababaraha fungsi penting
+            dina kahirupan masarakat, di antarana:
+        </p>
+
+        <ul>
+
+            <li>
+                <b>Fungsi hiburan:</b>
+
+                Jadi tontonan anu ngahibur masarakat.
+            </li>
+
+            <li>
+                <b>Fungsi atikan:</b>
+
+                Nepikeun pangajaran ngeunaan kahadéan
+                jeung kalakuan anu hadé.
+            </li>
+
+            <li>
+                <b>Fungsi budaya:</b>
+
+                Ngajaga jeung ngamumulé warisan budaya karuhun.
+            </li>
+
+            <li>
+                <b>Fungsi sosial:</b>
+
+                Jadi tempat ngumpulna masarakat sarta
+                ngaraketkeun duduluran.
+            </li>
+
+        </ul>
+
+        <div class="highlight">
+
+            Ajén-inajén anu bisa dicokot tina pintonan wayang
+            di antarana kajujuran, kawani, kasatiaan,
+            tanggung jawab, jeung silih tulungan.
+
+        </div>
+
+    </section>
+
+
+    <!-- 8. KACINDEKAN -->
+    <section class="card">
+
+        <h2>8. Kacindekan</h2>
+
+        <p>
+            Wayang mangrupa salah sahiji kasenian tradisional
+            Nusantara anu miboga ajén budaya jeung ajén atikan.
+
+            Di Tatar Sunda, Wayang Golek jadi kasenian
+            anu dipikawanoh ku masarakat.
+        </p>
+
+        <p>
+            Ku kituna, urang salaku generasi ngora kudu
+            reueus kana kasenian wayang sarta milu
+            ngamumulé sangkan henteu leungit ku kamajuan jaman.
+        </p>
+
+    </section>
+
+
+    <!-- 9. VIDEO YOUTUBE -->
+    <section class="card">
+
+        <h2>9. Video Pangajaran</h2>
+
+        <div class="video-box">
+
+            <div style="font-size: 2.2rem; color: var(--dark-pink);">
+                ▷
+            </div>
+
+            <p>
+                <b>Pidéo ngeunaan Wayang</b>
+            </p>
+
+            <p>
+                Link pidéo YouTube tugas tiasa diasupkeun di dieu.
+            </p>
+
+            <!-- GANTI LINK DI BAWAH IEU KU LINK YOUTUBE KAMU -->
+
+            <a class="video-link"
+               href="https://youtu.be/jyzYEoSQ62w?feature=shared"
+               target="_blank"
+               rel="noopener">
+
+                Tingali Video YouTube
+
+            </a>
+
+            <p style="font-size: .85rem; color: #a8767e; margin-top: 14px;">
+                Catetan: ganti href="#" ku URL pidéo YouTube anjeun.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- TOMBOL BALIK -->
+    <div style="text-align:center;">
+
+        <a class="back-link" href="daftar isi.html">
+            ୨୧ Balik ka Daptar Eusi
+        </a>
+
+    </div>
+
+</main>
+
+
+<!-- FOOTER -->
+<footer>
+    Damelan Salma kalayan asih ୨୧ 2026
+</footer>
+
+</body>
+</html>

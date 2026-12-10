@@ -1,0 +1,542 @@
+
+<!DOCTYPE html>
+<html lang="su">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Materi Pedaran Tradisi | Seratan Salma</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600&family=Playfair+Display:ital,wght@0,400;1,700&family=Quicksand:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --soft-pink: #fff0f3;
+            --ribbon-pink: #ffb7c5;
+            --dark-pink: #d88193;
+            --text-brown: #6d4c41;
+            --white: #ffffff;
+            --cream-puff: #fff8f9;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            margin: 0;
+            background-color: var(--soft-pink);
+            background-image: radial-gradient(#f8bbd0 0.5px, transparent 0.5px);
+            background-size: 20px 20px;
+            font-family: 'Quicksand', sans-serif;
+            color: var(--text-brown);
+            line-height: 1.8;
+        }
+
+        /* HEADER */
+        header {
+            background: var(--white);
+            padding: 18px 6%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 18px;
+            border-bottom: 2px solid var(--ribbon-pink);
+            position: sticky;
+            top: 0;
+            z-index: 10;
+        }
+
+        .logo {
+            font-family: 'Dancing Script', cursive;
+            font-size: 1.8rem;
+            color: var(--dark-pink);
+            white-space: nowrap;
+        }
+
+        nav {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 18px;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: var(--text-brown);
+            font-weight: 600;
+            transition: .2s;
+        }
+
+        nav a:hover {
+            color: var(--dark-pink);
+        }
+
+        /* MAIN CONTENT */
+        .container {
+            max-width: 950px;
+            margin: 38px auto;
+            padding: 0 20px;
+        }
+
+        .hero {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .bow {
+            color: var(--dark-pink);
+            font-size: 2.4rem;
+        }
+
+        h1 {
+            font-family: 'Dancing Script', cursive;
+            color: var(--dark-pink);
+            font-size: clamp(2.7rem, 7vw, 4rem);
+            line-height: 1.2;
+            margin: 5px 0 8px;
+        }
+
+        .subtitle {
+            font-family: 'Playfair Display', serif;
+            font-style: italic;
+            color: #a8767e;
+            margin: 0;
+        }
+
+        /* MATERI CARD */
+        .card {
+            background: var(--white);
+            border: 2px dashed var(--ribbon-pink);
+            border-radius: 25px;
+            padding: 28px 32px;
+            margin: 22px 0;
+            box-shadow: 8px 8px 0 var(--ribbon-pink);
+        }
+
+        h2 {
+            font-family: 'Dancing Script', cursive;
+            font-size: 2.15rem;
+            color: var(--dark-pink);
+            margin: 0 0 12px;
+            border-bottom: 1px dotted var(--ribbon-pink);
+            padding-bottom: 8px;
+        }
+
+        h3 {
+            color: var(--dark-pink);
+            margin-bottom: 5px;
+        }
+
+        p {
+            margin: 10px 0;
+        }
+
+        ul, ol {
+            padding-left: 24px;
+        }
+
+        li {
+            margin: 7px 0;
+        }
+
+        .highlight {
+            background: var(--cream-puff);
+            border-left: 5px solid var(--ribbon-pink);
+            border-radius: 12px;
+            padding: 14px 18px;
+            margin: 14px 0;
+        }
+
+        /* GRID */
+        .two-col {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 18px;
+        }
+
+        .mini-card {
+            background: var(--cream-puff);
+            border: 1px solid #ffe0e7;
+            border-radius: 16px;
+            padding: 17px;
+        }
+
+        /* YOUTUBE */
+        .video-box {
+            text-align: center;
+            background: var(--cream-puff);
+            border: 2px dashed var(--ribbon-pink);
+            border-radius: 18px;
+            padding: 25px 18px;
+        }
+
+        .video-link {
+            display: inline-block;
+            margin-top: 10px;
+            padding: 10px 20px;
+            background: var(--dark-pink);
+            color: white;
+            border-radius: 25px;
+            text-decoration: none;
+            font-weight: 700;
+        }
+
+        .video-link:hover {
+            background: #c66f83;
+        }
+
+        .back-link {
+            display: inline-block;
+            color: var(--dark-pink);
+            text-decoration: none;
+            font-weight: 700;
+            margin-top: 8px;
+        }
+
+        /* FOOTER */
+        footer {
+            text-align: center;
+            padding: 35px 15px;
+            font-family: 'Dancing Script', cursive;
+            font-size: 1.4rem;
+            color: var(--dark-pink);
+        }
+
+        /* RESPONSIVE */
+        @media (max-width: 700px) {
+            header {
+                flex-direction: column;
+            }
+
+            nav {
+                justify-content: center;
+                gap: 12px;
+            }
+
+            .two-col {
+                grid-template-columns: 1fr;
+            }
+
+            .card {
+                padding: 22px 20px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+    <div class="logo">Seratan Salma ୨୧</div>
+
+    <nav>
+        <a href="index.html">Beranda</a>
+        <a href="daftar isi.html">Daptar Eusi</a>
+        <a href="biodata.html">Biodata</a>
+        <a href="kontak.html">Kontak</a>
+    </nav>
+</header>
+
+
+<main class="container">
+
+    <!-- JUDUL -->
+    <section class="hero">
+        <div class="bow">୨୧</div>
+
+        <h1>Pedaran Tradisi</h1>
+
+        <p class="subtitle">
+            Matéri Pangajaran Basa Sunda • Kelas XI
+        </p>
+    </section>
+
+
+    <!-- 1. WANGENAN -->
+    <section class="card">
+
+        <h2>1. Wangenan Pedaran Tradisi</h2>
+
+        <p>
+            <b>Pedaran tradisi</b> nyaéta téks anu medar atawa ngajelaskeun hiji tradisi anu hirup di masarakat.
+
+            Eusina bisa ngawengku asal-usul, tujuan, waktu jeung tempat lumangsungna, runtuyan kagiatan, pakakas anu dipaké, sarta ajén-inajén anu nyangkaruk dina éta tradisi.
+        </p>
+
+        <div class="highlight">
+            <b>Intina:</b>
+
+            Pedaran tradisi miboga tujuan sangkan nu maca leuwih mikawanoh, ngarti, jeung ngahargaan tradisi minangka bagian tina budaya masarakat.
+        </div>
+
+    </section>
+
+
+    <!-- 2. TUJUAN -->
+    <section class="card">
+
+        <h2>2. Tujuan Pedaran Tradisi</h2>
+
+        <ul>
+            <li>Ngawanohkeun rupa-rupa tradisi ka masarakat, utamana ka generasi ngora.</li>
+
+            <li>Ngajelaskeun sajarah, maksud, jeung prosés lumangsungna hiji tradisi.</li>
+
+            <li>Ngajaga sangkan pangaweruh ngeunaan tradisi henteu leungit.</li>
+
+            <li>Ngaronjatkeun rasa reueus jeung nyaah kana budaya sorangan.</li>
+        </ul>
+
+    </section>
+
+
+    <!-- 3. CIRI-CIRI -->
+    <section class="card">
+
+        <h2>3. Ciri-ciri Pedaran Tradisi</h2>
+
+        <ul>
+            <li>Ngabahas hiji tradisi atawa kabiasaan anu aya di masarakat.</li>
+
+            <li>Eusina dumasar kana fakta, katerangan, atawa informasi anu bisa dipercaya.</li>
+
+            <li>Ngagunakeun basa anu écés, merenah, tur gampang kaharti.</li>
+
+            <li>Ngajéntrékeun unsur-unsur tradisi sacara runtut.</li>
+
+            <li>Ngandung informasi ngeunaan ajén budaya jeung kahirupan masarakat.</li>
+        </ul>
+
+    </section>
+
+
+    <!-- 4. STRUKTUR -->
+    <section class="card">
+
+        <h2>4. Struktur Pedaran Tradisi</h2>
+
+        <div class="two-col">
+
+            <div class="mini-card">
+                <h3>① Bubuka</h3>
+
+                <p>
+                    Bagian awal anu ngenalkeun ngaran tradisi jeung gambaran umumna.
+                </p>
+            </div>
+
+            <div class="mini-card">
+                <h3>② Eusi</h3>
+
+                <p>
+                    Bagian anu ngajelaskeun asal-usul, tujuan, waktu, tempat, jeung runtuyan prak-prakan tradisi.
+                </p>
+            </div>
+
+            <div class="mini-card">
+                <h3>③ Panutup</h3>
+
+                <p>
+                    Bagian pamungkas anu eusina kacindekan, ajén-inajén, atawa harepan pikeun ngamumulé tradisi.
+                </p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- 5. KAEDAH BASA -->
+    <section class="card">
+
+        <h2>5. Kaédah Basa</h2>
+
+        <p>
+            Dina nyieun pedaran tradisi, aya sababaraha hal anu kudu diperhatikeun dina ngagunakeun basa, di antarana:
+        </p>
+
+        <ul>
+
+            <li>
+                <b>Kecap barang:</b>
+
+                Pikeun nyebutkeun ngaran jalma, tempat, barang, atawa kagiatan.
+
+                Contona: karuhun, lembur, pakakas.
+            </li>
+
+            <li>
+                <b>Kecap pagawéan:</b>
+
+                Pikeun ngajelaskeun kagiatan.
+
+                Contona: ngarakit, ngariung, ngalaksanakeun.
+            </li>
+
+            <li>
+                <b>Kecap panuduh waktu jeung tempat:</b>
+
+                Contona: baheula, unggal taun, di lembur.
+            </li>
+
+            <li>
+                <b>Kecap panyambung:</b>
+
+                Pikeun ngahubungkeun kalimah atawa katerangan.
+
+                Contona: tuluy, sanggeus éta, ku sabab kitu.
+            </li>
+
+            <li>
+                <b>Kalimat anu informatif:</b>
+
+                Eusina ngajelaskeun informasi kalawan écés sarta henteu kaleuleuwihi.
+            </li>
+
+        </ul>
+
+    </section>
+
+
+    <!-- 6. CONTO PEDARAN -->
+    <section class="card">
+
+        <h2>6. Conto Pedaran Tradisi: Seren Taun</h2>
+
+        <h3>Bubuka</h3>
+
+        <p>
+            Seren Taun nyaéta salah sahiji tradisi masarakat Sunda anu patali jeung kahirupan tatanén, utamana minangka ungkapan rasa sukur kana hasil panén.
+
+            Tradisi ieu masih dipiara di sababaraha wewengkon di Jawa Barat.
+        </p>
+
+
+        <h3>Eusi</h3>
+
+        <p>
+            Seren Taun biasana dilaksanakeun sataun sakali sanggeus panén.
+
+            Dina ieu tradisi, masarakat ngariung pikeun ngalaksanakeun rupa-rupa kagiatan adat.
+
+            Salah sahiji kagiatan anu dipikawanoh nyaéta ngarakit jeung mawa hasil bumi, kaasup paré, minangka lambang rasa sukur.
+
+            Dina prak-prakanana, bisa aya kasenian tradisional, doa babarengan, jeung kagiatan séjén anu luyu jeung kabiasaan unggal wewengkon.
+        </p>
+
+        <p>
+            Tradisi Seren Taun ngandung ajén gotong royong, kabersamaan, rasa sukur, jeung pangajén kana alam.
+
+            Ieu tradisi ogé jadi salah sahiji cara pikeun ngawanohkeun warisan budaya ka generasi ngora.
+        </p>
+
+
+        <h3>Panutup</h3>
+
+        <p>
+            Ku kituna, Seren Taun lain saukur acara adat, tapi ogé ngandung ajén-inajén anu penting dina kahirupan masarakat.
+
+            Tradisi ieu perlu dipikawanoh jeung dipiara sangkan warisan budaya Sunda tetep hirup.
+        </p>
+
+    </section>
+
+
+    <!-- 7. LANGKAH-LANGKAH -->
+    <section class="card">
+
+        <h2>7. Léngkah-léngkah Nyieun Pedaran Tradisi</h2>
+
+        <ol>
+
+            <li>
+                Nangtukeun tradisi anu rék dipedar.
+            </li>
+
+            <li>
+                Ngumpulkeun informasi tina sumber anu bisa dipercaya, kaasup wawancara jeung narasumber lamun diperlukeun.
+            </li>
+
+            <li>
+                Nyatet asal-usul, tujuan, waktu, tempat, jeung runtuyan kagiatan tradisi.
+            </li>
+
+            <li>
+                Nyusun kerangka tulisan anu ngawengku bubuka, eusi, jeung panutup.
+            </li>
+
+            <li>
+                Ngamekarkeun kerangka jadi paragraf anu runtut tur ngagunakeun basa Sunda anu merenah.
+            </li>
+
+            <li>
+                Mariksa deui eusi, éjahan, jeung kalimah sangkan écés sarta gampang kaharti.
+            </li>
+
+        </ol>
+
+    </section>
+
+
+    <!-- 8. VIDEO YOUTUBE -->
+    <section class="card">
+
+        <h2>8. Video Pangajaran</h2>
+
+        <div class="video-box">
+
+            <div style="font-size: 2.2rem; color: var(--dark-pink);">
+                ▷
+            </div>
+
+            <p>
+                <b>Pidéo ngeunaan Pedaran Tradisi</b>
+            </p>
+
+            <p>
+                Link pidéo YouTube tugas tiasa diasupkeun di dieu.
+            </p>
+
+            <!-- GANTI LINK DI BAWAH INI KU LINK YOUTUBE KAMU -->
+
+            <a class="video-link"
+               href="https://youtu.be/nOvL25K5s-Q?feature=shared"
+               target="_blank"
+               rel="noopener">
+
+                Tingali Video YouTube
+
+            </a>
+
+            <p style="font-size: .85rem; color: #a8767e; margin-top: 14px;">
+                Catetan: ganti href="#" ku URL pidéo YouTube anjeun.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- TOMBOL BALIK -->
+    <div style="text-align:center;">
+
+        <a class="back-link" href="daftar isi.html">
+            ୨୧ Balik ka Daptar Eusi
+        </a>
+
+    </div>
+
+</main>
+
+
+<!-- FOOTER -->
+<footer>
+    Damelan Salma kalayan asih ୨୧ 2026
+</footer>
+
+</body>
+</html>
